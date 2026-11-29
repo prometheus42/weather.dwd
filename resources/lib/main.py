@@ -33,8 +33,15 @@ PRESSURE_UNIT = 'hPa'  # set pressure unit manually to match DWD data
 DATE_SHORT_FORMAT = xbmc.getRegion('dateshort')
 DATE_LONG_FORMAT = xbmc.getRegion('datelong')
 TIME_FORMAT = xbmc.getRegion('time')
-WEEKDAY_FORMAT = '%a'
 
+# Kodi core strings for weekday names (follow the Kodi UI language, independent of OS locale)
+# Long names: Monday=11 ... Sunday=17, short names: Mon=41 ... Sun=47
+WEEKDAY_LONG_STRING_ID = 11
+WEEKDAY_SHORT_STRING_ID = 41
+
+def get_weekday_name(weekday, short=False):
+    base_id = WEEKDAY_SHORT_STRING_ID if short else WEEKDAY_LONG_STRING_ID
+    return xbmc.getLocalizedString(base_id + weekday)
 
 def set_property(name, value):
     """Set a property on the weather window object."""
@@ -98,9 +105,9 @@ def set_properties_for_weather_data(weather_data):
             set_property(f'Day{no}.OutlookIcon', get_icon_path_for_weather(day['icon']))
             set_property(f'Day{no}.FanartCode', get_icon_code_for_weather(day['icon']))
         # Daily.1.xxx - Daily.10.xxx
-        set_property(f'Daily.{no+1}.ShortDay', dt.strftime(WEEKDAY_FORMAT))
+        set_property(f'Daily.{no+1}.ShortDay', get_weekday_name(dt.weekday(), short=True))
         set_property(f'Daily.{no+1}.ShortDate', dt.strftime(DATE_SHORT_FORMAT))
-        set_property(f'Daily.{no+1}.LongDay', dt.strftime('%A')) # used by skin "skin.arctic.zephyr.martian"
+        set_property(f'Daily.{no+1}.LongDay', get_weekday_name(dt.weekday())
         set_property(f'Daily.{no+1}.Outlook', DWD_ICON_MAPPING[day['icon']])
         set_property(f'Daily.{no+1}.OutlookIcon', get_icon_path_for_weather(day['icon']))
         set_property(f'Daily.{no+1}.FanartCode', get_icon_code_for_weather(day['icon']))
