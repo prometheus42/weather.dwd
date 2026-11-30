@@ -1,6 +1,14 @@
-# weather.dwd - A Kodi Plugin for the German weather service (DWD) weather forecasts
+# weather.dwd - A Kodi Plugin for the German weather service (DWD) weather forecasts (fork)
+> This is a fork. I am not the author of this add-on. Library Refresh was created by Christian Wichmann (prometheus42). The original project is [LinogeFly/kodi-library-refresh](https://github.com/prometheus42/weather.dwd), and all credit for the add-on belongs there. The license is unchanged (GPL-3.0, see LICENSE). Please report problems with the changes listed here to this fork, not to the original author.
 This Kodi addon fetches weather reports from the German weather service.
 
+## Changes in this fork
+Based on version weather.dwd-0.10-beta of the original.
+
+weather.dwd-0.10.1-beta:
+The weekday names were built with `strftime('%a')` / `%A`, which depends on the system locale. LibreELEC don’t set that locale to the Kodi language, so the names stayed in English. This is fixed now. Weekday names get local now from language which is set in Kodi.
+
+---
 The weather data for this addon are provided by the Deutscher Wetterdienst
 (DWD) for the use in the official WarnWetter app. It provides weather forecasts
 mainly for Germany, other locations may be supported. All spatial data
