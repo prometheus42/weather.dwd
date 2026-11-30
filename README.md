@@ -1,5 +1,6 @@
+https://github.com/prometheus42/weather.dwd
 # weather.dwd - A Kodi Plugin for the German weather service (DWD) weather forecasts (fork)
-> This is a fork. I am not the author of this add-on. Library Refresh was created by Christian Wichmann (prometheus42). The original project is [LinogeFly/kodi-library-refresh](https://github.com/prometheus42/weather.dwd), and all credit for the add-on belongs there. The license is unchanged (GPL-3.0, see LICENSE). Please report problems with the changes listed here to this fork, not to the original author.
+> This is a fork. I am not the author of this add-on. Library Refresh was created by Christian Wichmann (prometheus42). The original project is [prometheus42/weather.dwd](https://github.com/prometheus42/weather.dwd), and all credit for the add-on belongs there. The license is unchanged ([GPL-3.0](https://github.com/prometheus42/weather.dwd#GPL-3.0-1-ov-file), see LICENSE). Please report problems with the changes listed here to this fork, not to the original author.
 This Kodi addon fetches weather reports from the German weather service.
 
 ## Changes in this fork
