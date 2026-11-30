@@ -18,17 +18,6 @@ More information about the DWD can be found on their [homepage](https://www.dwd.
 
 All weather stations for which information can be obtained can be found in the [station list from the DWD](https://www.dwd.de/DE/leistungen/met_verfahren_mosmix/mosmix_stationskatalog.cfg).
 
-## Installation
-Download the newest release from the [Github Releases page](https://github.com/prometheus42/weather.dwd/releases) and install it
-manually in Kodi.
-
-## Build
-To build a new release, the version has to be changed in addon.xml and the
-changelog has to be updated. After that the release archive can be created with
-the following command:
-
-    pipenv run python build.py 
-
 ## Links
 * This plugin is based on the NOAA plugin: https://github.com/randallspicher/weather.noaa/
 * Some code was taken from: https://github.com/vlmaksime/weather.gismeteo/
