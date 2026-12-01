@@ -1,3 +1,5 @@
+v0.10.1
+- The weekday names get local language from Kodi now
 v0.10.0
 - Fix missing day name for skin "skin.arctic.zephyr.martian".
 - Refactor addon to fix warnings and errors from kodi-addon-checker.
